@@ -1,6 +1,9 @@
-age=18
+age=17
+vote_id="yes"
 if age>=18:
     print("eligible to vote")
+elif vote_id=="yes":
+    print("you can vote")
 else:
     print("not eligible to vote")
 
